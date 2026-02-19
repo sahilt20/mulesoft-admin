@@ -25,8 +25,8 @@ graph TD
         Backend_Y["Backend Systems / Corporate Network"]
     end
 
-    CH_VPN_GW <-->|Old IPsec Tunnel (Active)| CGW_X
-    CH_VPN_GW <-->|New IPsec Tunnel (Active/Testing)| CGW_Y
+    CH_VPN_GW -- "Old IPsec Tunnel (Active)" --- CGW_X
+    CH_VPN_GW -- "New IPsec Tunnel (Testing)" --- CGW_Y
     
     CGW_X --- Backend_X
     CGW_Y --- Backend_Y
